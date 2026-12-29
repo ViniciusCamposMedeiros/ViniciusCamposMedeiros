@@ -36,7 +36,7 @@ Estudante de Engenharia da Computação na Facens. Gosto de projetos em que o so
   </tr>
 </table>
 
-Também participei do site da confeitaria [Cris Deguste](https://github.com/saragenzmenegat/Cris-Deguste), feito em grupo.
+Também desenvolvi a maior parte do site da confeitaria [Cris Deguste](https://github.com/saragenzmenegat/Cris-Deguste), feito em grupo. A IA gerou a base e ajudou em efeitos como o hover; textos, cores, tamanhos e imagens ficaram comigo.
 
 ### No GitHub
 
