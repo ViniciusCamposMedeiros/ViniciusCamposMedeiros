@@ -12,7 +12,7 @@ Procuro meu primeiro estágio na área, em sistemas embarcados ou desenvolviment
 |---|---|---|
 | **[Triagem de recicláveis](https://github.com/ViniciusCamposMedeiros/triagem-reciclaveis)** | A webcam identifica plástico ou metal e o Arduino separa com um cilindro pneumático | Python, YOLOv8, OpenCV, C++, PlatformIO |
 | **[Brick Check](https://github.com/ViniciusCamposMedeiros/brick-check)** | Controla as peças que faltam em conjuntos LEGO e exporta listas e manuais | JavaScript, API do Rebrickable |
-| **[Cris Deguste](https://github.com/saragenzmenegat/Cris-Deguste)** | Site de uma confeitaria, feito em grupo · [ver no ar](https://cris-deguste.vercel.app) | HTML, CSS, JavaScript |
+| **[Cris Deguste](https://github.com/saragenzmenegat/Cris-Deguste)** | Site de uma confeitaria, feito em grupo | HTML, CSS, JavaScript |
 
 ## Tecnologias
 
