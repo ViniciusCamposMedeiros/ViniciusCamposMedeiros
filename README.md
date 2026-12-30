@@ -34,6 +34,14 @@ Estudante de Engenharia da Computação na Facens. Gosto de projetos em que o so
       <br><sub>JavaScript · API do Rebrickable</sub>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/ViniciusCamposMedeiros/coletor-de-lixo"><img alt="Circuito com cinco sensores ultrassônicos ligados a um ESP32" src="https://raw.githubusercontent.com/ViniciusCamposMedeiros/coletor-de-lixo/main/docs/circuito.png" width="100%"></a>
+      <br><b><a href="https://github.com/ViniciusCamposMedeiros/coletor-de-lixo">🗑️ Coletor de lixo inteligente</a></b> · <a href="https://wokwi.com/projects/459697492020593665">abrir simulação</a>
+      <br>Um ESP32 mede o nível de 5 containers de lixo e envia pela internet quais estão cheios.
+      <br><sub>C++ · ESP32 · Wi-Fi · Supabase · Wokwi</sub>
+    </td>
+  </tr>
 </table>
 
 Também desenvolvi a maior parte do site da confeitaria [Cris Deguste](https://github.com/saragenzmenegat/Cris-Deguste), feito em grupo. A IA gerou a base e ajudou em efeitos como o hover; textos, cores, tamanhos e imagens ficaram comigo.
